@@ -56,4 +56,4 @@ Performance improvements
 
 ❤️ Credits
 
-Developed by [Your Name]. Open-source and free to use.
+Developed by Himiko. Open-source and free to use.
